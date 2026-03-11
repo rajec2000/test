@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Przekroczono limit czasu</title>
+
+<meta name="description" content="Operacja nie została ukończona z powodu przekroczenia limitu czasu.">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+
+<link rel="icon" type="image/gif" href="../../assets/favicon.ico">
+<link rel="stylesheet" href="../../css/timeout.css">
+</head>
+
+<body>
+<main class="box" aria-label="Przekroczono limit czasu">
+    <div class="head">
+        <div class="badge" aria-hidden="true">
+            <span class="badge-dot"></span>
+        </div>
+
+        <div>
+            <div class="title">Przekroczono limit czasu</div>
+            <div class="subtitle" id="timeoutSubtitle">Operacja trwała zbyt długo</div>
+        </div>
+    </div>
+
+    <div class="content">
+        <section class="notice" aria-label="Informacja o przekroczeniu limitu czasu">
+            <h1 class="notice-title">Limit czasu przekroczony</h1>
+
+            <p class="notice-text" id="timeoutMessage">
+                Operacja nie została ukończona z powodu przekroczenia limitu czasu.
+                Możesz spróbować ponownie lub wrócić do panelu.
+            </p>
+
+            <div class="actions">
+                <a class="btn clickable" id="retryBtn" href="../../index.html" draggable="false">Spróbuj ponownie</a>
+                <a class="btn clickable" id="backBtn" href="../../index.html" draggable="false">Powróć do panelu</a>
+            </div>
+        </section>
+
+        <div class="note">
+            Jeśli problem się powtarza, sprawdź połączenie i spróbuj ponownie.
+        </div>
+    </div>
+</main>
+
+<script src="../../js/redirect-profiles.js"></script>
+<script src="../../js/timeout.js"></script>
+</body>
+</html>
